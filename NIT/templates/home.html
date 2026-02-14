@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #67448c, #7592c3);
+        }
+
+        .navbar{
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 60px;
+            background-color: rgba(0,0,0,0.2);
+        }
+
+        .navbar h2{
+            color:white;
+            font-weight:600;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            color:white;
+            margin-left:25px;
+            font-size:16px;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#ffd369;
+        }
+
+        .hero{
+            height:90vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+            font-size:22px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>Mariya</h2>
+
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="signup.html">Signup</a>
+            <a href="login.html">Login</a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <p>This is a Mini CRM web Application Built with Django</p>
+    </div>
+
+</body>
+</html>
